@@ -1,0 +1,30 @@
+# Git и документация
+.git
+.dockerignore
+Dockerfile
+README.md
+
+# Логи, временные файлы, системный мусор
+*.log
+*.tmp
+*.swp
+*.bak
+*.out
+*.exe
+*.test
+.DS_Store
+
+# IDE / редакторы
+.vscode/
+.idea/
+
+# Папки с кэшем / временными данными
+/testdata
+/temp
+/go
+node_modules
+bin/
+dist/
+
+# Тестовые файлы Go (если не нужны в образе)
+*_test.go

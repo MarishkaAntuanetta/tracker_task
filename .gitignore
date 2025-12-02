@@ -1,0 +1,30 @@
+cat > .gitignore <<EOF
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go
+/bin/
+/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Secrets
+.env
+secrets.env
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+EOF
